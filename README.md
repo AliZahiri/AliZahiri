@@ -13,6 +13,8 @@ I work at the intersection of platform engineering, backend development, automat
 
 Alongside DevOps and platform work, I also build Python-based backend services, APIs, automation tools, and AI-assisted application workflows with attention to deployment, monitoring, reliability, and operational simplicity.
 
+I am also expanding my open-source engineering work into Kubernetes internals and Go, with a focus on Cluster Autoscaler, cloud-provider contracts, scaling behavior, and infrastructure reliability.
+
 ## GitHub Activity
 
 <p align="center">
@@ -33,6 +35,9 @@ card service.
 * Python backend services, APIs, automation tools, and workflow integrations
 * AI, LLM, and RAG platform infrastructure with routing, storage, inference, and monitoring concerns
 * Kubernetes-ready architecture and scalable service design
+* Kubernetes internals, worker-node autoscaling, and cloud-provider integration
+* Go-based infrastructure engineering and reliability-focused testing
+* External gRPC provider contracts and autoscaling failure behavior
 * Docker and Docker Compose deployment patterns for production-like environments
 * API gateway and reverse proxy layers with Kong, decK, Nginx, Traefik, and APISIX
 * GitLab CI templates for build, test, deploy, rollback, and repeatable delivery
@@ -51,6 +56,8 @@ card service.
 | Observability        | Prometheus, Grafana, Alertmanager, Loki, exporters, dashboards              |
 | API Gateway          | Kong, decK, Nginx, Traefik, APISIX, routing, access logs, rate limits       |
 | AI/LLM Platforms     | RAG, LLM routing, vector databases, GPU inference planning, monitoring      |
+| Kubernetes Engineering | Cluster Autoscaler, scheduling behavior, NodeGroup lifecycle, cloud-provider abstractions |
+| Go & Open Source Engineering | Source-level investigation, regression testing, and upstream-compatible infrastructure development |
 | Automation           | Ansible, Python, Bash, Terraform, operational scripts                       |
 | Systems              | Linux, Ubuntu, systemd, networking, firewalling, backup and replication     |
 
@@ -70,6 +77,28 @@ runbooks. Most evidence gates run offline against supplied metadata; a passing
 gate does not prove that a live platform is healthy. Compose traffic promotion
 also depends on runtime health checks, proxy switching, rollback readiness, and
 the deployment assumptions documented in its guide.
+
+## Open Source Engineering
+
+### Kubernetes Cluster Autoscaler
+
+I maintain a personal fork of Kubernetes Cluster Autoscaler as an independent open-source engineering workstream, focused on understanding and improving autoscaling behavior, cloud-provider abstractions, and infrastructure reliability.
+
+Current technical focus:
+
+* Go-based autoscaler internals
+* Scale-up and scale-down behavior
+* CloudProvider and NodeGroup contracts
+* External gRPC provider architecture
+* Reliability and failure-mode regression testing
+
+Personal development fork:
+https://github.com/AliZahiri/cluster-autoscaler
+
+Official core upstream:
+https://github.com/kubernetes-sigs/cluster-autoscaler
+
+The repository is a personal fork; upstream Kubernetes source and implementation remain owned and maintained by the Kubernetes project.
 
 ### Review a Concrete Engineering Control
 
@@ -103,6 +132,8 @@ I am organizing my public work around practical production engineering:
 * Gateway-as-code with Kong, decK, APISIX, and Nginx
 * Linux automation and operational baselines
 * Monitoring, backup, replication, and reliability-focused runbooks
+* Kubernetes internals and autoscaling reliability
+* Go-based infrastructure engineering and genuine upstream open-source contributions
 
 ## Collaboration
 
